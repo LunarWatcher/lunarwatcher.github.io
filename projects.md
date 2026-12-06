@@ -25,7 +25,7 @@ Kitsune is a combination of a few projects I have been wanting to do for a while
 
 ### stc - a C++ utility library
 
-[stc](https://codeberg.org/LunarWatcher/stc) is a small utility/compat library that adds some things C++ does not have, but that isn't worth a whole dedicated library. It mostly consists of standalone headers, though some headers depend on each other. Very much inspired by [stb](https://github.com/nothings/stb) in terms of structure.
+[stc](https://codeberg.org/LunarWatcher/stc) is a small utility/compat library that adds some things C++ does not have, but that isn't worth a whole dedicated library. It mostly consists of standalone headers, though some headers depend on each other. Very much inspired by [stb](https://github.com/nothings/stb) in terms of structure, though it has diverged a bit from this because header-only with anything that ends up including `windows.h` causes a lot of problems.
 
 ### moonbeam - a Linux-only Lua utility library
 
@@ -35,7 +35,7 @@ Kitsune is a combination of a few projects I have been wanting to do for a while
 
 [magpie](https://codeberg.org/LunarWatcher/magpie) is a C++-based server library, inspired in name by [Crow](https://github.com/CrowCpp/Crow). It powers some of my projects that require HTTP servers.
 
-Magpie was initially based on asio, a shit socket library that caused memory leaks. After lots of time fighting asio, I made [raven](https://codeberg.org/LunarWatcher/raven), an HTTP-specific socket library. Magpie uses raven for network connectivity, and in spite of being made to be a bare minimum library, has worked better and more reliably than asio. 
+Magpie was initially based on asio, a shit socket library that caused memory leaks. After lots of time fighting asio, I made [raven](https://codeberg.org/LunarWatcher/raven), an HTTP-specific socket library. Magpie uses raven for network connectivity, and in spite of being made to be a bare minimum library, has worked better and more reliably than asio.
 
 ### alui.cpp - an (unfinished) GUI library for allegro
 
@@ -68,12 +68,6 @@ Hazel was initially based on Crow, but later moved to magpie, my own HTTP server
 
 [WebDAV sync](https://codeberg.org/LunarWatcher/obsidian-webdav-sync) is a small obsidian plugin for syncing vaults to WebDAV.
 
-## Utilities
-
-### lspinstaller
-
-[lspinstaller](https://codeberg.org/LunarWatcher/lspinstaller) is a utility script for installing various LSPs. It largely exists because different distros support different LSPs, and require the rest to be downloaded in other exotic ways. That's also before accounting for the LSPs that are installed via pip or npm. Also largely came about because clangd in ubuntu's repos was out of date, and I needed a newer version.
-
 ## Web
 
 ### violet - a C++-based static site generator
@@ -90,7 +84,7 @@ This entire site was generated with iris templates :3
 
 ### dotfiles
 
-Though normally not a project, my [dotfiles](https://github.com/LunarWatcher/dotfiles) also include an automation suite big enough that it counts as one.
+Though normally not a project, my [dotfiles](https://github.com/LunarWatcher/dotfiles) also include an automation suite big enough that it counts as one to me.
 
 The main feature of it is the makefile setup, that allows me to just type a single make command to set up a new machine. It also includes a lot of other automation, a `.emacs` and `.zshrc` with lots of utilities, and attempts to gitops most of my core setup. Certainly has its problems, but I am happy with how it has turned out.
 
