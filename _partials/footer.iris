@@ -16,8 +16,8 @@
         </div>
     </div>
     <div>
-        <p>This site is anti-gen-AI.
-            All content is 100% organic and written by a foxwolfgirl.
+        <p>This site is anti-gen-AI. All content is 100% organic and written by a foxwolfgirl.
+            Feeding text, code, or images from this site into AI (for any purpose) is explicitly forbidden.
         </p>
             {#- I doubt this has any effect, but whatever. Fuck AI. (Edit: it did not, and one of my posts got
                 regurgitated by the AI plagiarism machine complex). For this to have any effect, it'll probably have to

@@ -11,7 +11,7 @@ See [88x31.png](assets/88x31.png)
 ## Pages
 
 * https://lunarwatcher.codeberg.page (canonical)
-* https://lunarwatcher.github.io (alternate, largely kept for backwards compat)
+* https://lunarwatcher.github.io (alternate, largely kept for backwards compat; prefer linking to the codeberg version of the site)
 
 ## License
 
