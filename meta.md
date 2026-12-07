@@ -96,7 +96,7 @@ See [webrings](/index.html#webrings)
 
 This blog, along with all my projects, are built without using AI. All ideas, code, text, and art have been created entirely without using the [environment-destroying, circularly financed, anti-human slop machines](https://isaaclyman.com/blog/posts/against-ai/).
 
-All my repos are under either an explicit or implicit AI ban. I have not bothered adding the formal ban to all of them because effort, which now makes this statement the implicit ban. The ban is total, and applies to both using slop machines for ingesting, as well as for producing code or text.
+All my repos are under either an explicit or implicit AI ban. I have not bothered adding the formal ban to all of them because effort, which now makes this statement the implicit ban. The ban is total, and applies to both using slop machines for ingesting, as well as for producing code, text, images, or anything else.
 
 [^1]: An unrendered file is a file that hasn't been processed by the templating system, i.e. a file that was copied directly to the output folder.
 [^2]: Pro tip: though it is paid, [Kagi](https://kagi.com) (a different search engine) is doing a lot of good work on, among other things, the small web. It has to be mentioned that they endorse AI slop machines, but they have toggles for disabling all of it, and the actual search algorithm isn't designed to force maximum slop. Their philosophy around search arguably makes kagi a lesser evil.
